@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+output/
+config/interests.yaml
+*.mp3
+.DS_Store
