@@ -1,0 +1,28 @@
+# Copy this to interests.yaml and fill in your own values.
+# interests.yaml is gitignored — never committed.
+
+profile:
+  name: "Your Name"
+  commute_minutes: 20        # Target listening length in minutes
+
+topics:
+  # Be specific with keywords — vague topics return noisy search results
+  - name: "AI and LLMs"
+    keywords: ["large language models", "AI agents", "Anthropic", "OpenAI"]
+    priority: high
+
+  - name: "Example Topic"
+    keywords: ["keyword one", "keyword two"]
+    priority: medium
+
+sources:
+  preferred:                 # Domains to weight more heavily
+    - "techcrunch.com"
+    - "arxiv.org"
+  excluded:                  # Domains to skip entirely
+    - "reddit.com"
+
+briefing:
+  style: "conversational"    # conversational | formal
+  language: "English"
+  greeting: true             # Include a good morning intro line
